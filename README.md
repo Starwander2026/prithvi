@@ -17,7 +17,7 @@ This demonstrates that our model can be utilized with an arbitrary number of tim
 
 ### Fine-tuning
 
-The model was fine-tuned using [TerraTorch](https://github.com/IBM/terratorch):
+The model was fine-tuned using [TerraTorch](https://github.com/IBM/terratorch) which you can install with `pip install terratorch`. For fine-tuning run:
 
 ```shell
 terratorch fit -c burn_scars_config.yaml
